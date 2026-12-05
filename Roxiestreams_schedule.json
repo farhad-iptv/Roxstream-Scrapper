@@ -10,7 +10,7 @@
     "streams": [
       "https://admin2.formaturamaxi.com.br/tnt.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -21,9 +21,9 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://tedesco.formaturamaxi.com.br/foxd.m3u8"
+      "https://admin2.formaturamaxi.com.br/main.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -34,10 +34,9 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://tedesco.formaturamaxi.com.br/foxd.m3u8",
-      "https://tedesco.formaturamaxi.com.br/fsp.m3u8"
+      "https://tedesco.formaturamaxi.com.br/cbssn.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -47,10 +46,8 @@
     "stream_page": "https://roxiestreams.su/soccer-streams-3",
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -61,11 +58,9 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/one.m3u8",
-      "https://admin2.formaturamaxi.com.br/peacock.m3u8",
-      "https://admin2.formaturamaxi.com.br/skyde.m3u8"
+      "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -76,9 +71,10 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/beines.m3u8"
+      "https://admin2.formaturamaxi.com.br/dep.m3u8",
+      "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -89,9 +85,10 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://tedesco.formaturamaxi.com.br/beinhk.m3u8"
+      "https://admin2.formaturamaxi.com.br/beinhk.m3u8",
+      "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -102,9 +99,10 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/f1.m3u8"
+      "https://admin2.formaturamaxi.com.br/one.m3u8",
+      "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -115,9 +113,10 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/play.m3u8"
+      "https://admin2.formaturamaxi.com.br/aston.m3u8",
+      "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -128,9 +127,10 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin.formaturamaxi.com.br/l1max.m3u8"
+      "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+      "https://tedesco.formaturamaxi.com.br/usa.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -141,10 +141,9 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/manunited.m3u8",
-      "https://admin2.formaturamaxi.com.br/nbcsn.m3u8"
+      "https://admin2.formaturamaxi.com.br/leeds.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -155,9 +154,9 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/colo.m3u8"
+      "https://admin2.formaturamaxi.com.br/prem.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -168,10 +167,9 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://tedesco.formaturamaxi.com.br/foxd.m3u8",
-      "https://tedesco.formaturamaxi.com.br/fsp.m3u8"
+      "https://tedesco.formaturamaxi.com.br/cbssn.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -181,10 +179,8 @@
     "stream_page": "https://roxiestreams.su/soccer-streams-9",
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://tedesco.formaturamaxi.com.br/dep.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -194,10 +190,8 @@
     "stream_page": "https://roxiestreams.su/soccer-streams-3",
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -208,9 +202,10 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/beines.m3u8"
+      "https://admin2.formaturamaxi.com.br/dep.m3u8",
+      "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -221,9 +216,9 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://tedesco.formaturamaxi.com.br/fana.m3u8"
+      "https://admin2.formaturamaxi.com.br/benfica.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -234,9 +229,9 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin.formaturamaxi.com.br/fana2.m3u8"
+      "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -247,10 +242,9 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin.formaturamaxi.com.br/fana3.m3u8",
-      "https://admin.formaturamaxi.com.br/fana3es.m3u8"
+      "https://admin2.formaturamaxi.com.br/bein.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -261,9 +255,10 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://tedesco.formaturamaxi.com.br/beinhk.m3u8"
+      "https://admin2.formaturamaxi.com.br/beinhk.m3u8",
+      "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -273,10 +268,19 @@
     "stream_page": "https://roxiestreams.su/soccer-streams-18",
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://admin.formaturamaxi.com.br/fana5.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
+  },
+  {
+    "category": "Soccer",
+    "title": "Nottingham vs Brighton",
+    "start_time": "December 5, 2026 9:30 AM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/soccer-streams-20",
+    "group": "Soccer",
+    "epg_id": "Soccer.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -286,11 +290,8 @@
     "stream_page": "https://roxiestreams.su/soccer-streams-19",
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://admin.formaturamaxi.com.br/fana6.m3u8",
-      "https://admin.formaturamaxi.com.br/l1.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -301,9 +302,10 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/f1.m3u8"
+      "https://admin2.formaturamaxi.com.br/one.m3u8",
+      "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -314,22 +316,10 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/beines.m3u8"
+      "https://admin2.formaturamaxi.com.br/dep.m3u8",
+      "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
-  },
-  {
-    "category": "Soccer",
-    "title": "Nottingham vs Brighton",
-    "start_time": "December 5, 2026 9:30 AM",
-    "is_live": false,
-    "stream_page": "https://roxiestreams.su/soccer-streams-20",
-    "group": "Soccer",
-    "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://admin.formaturamaxi.com.br/fana7.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -339,11 +329,8 @@
     "stream_page": "https://roxiestreams.su/soccer-streams-21",
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://admin.formaturamaxi.com.br/fana8.m3u8",
-      "https://admin.formaturamaxi.com.br/fana8en.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -354,11 +341,9 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/one.m3u8",
-      "https://admin2.formaturamaxi.com.br/peacock.m3u8",
-      "https://admin2.formaturamaxi.com.br/skyde.m3u8"
+      "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -369,9 +354,9 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin.formaturamaxi.com.br/fana2.m3u8"
+      "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -382,22 +367,10 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://tedesco.formaturamaxi.com.br/beinhk.m3u8"
+      "https://admin2.formaturamaxi.com.br/beinhk.m3u8",
+      "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
-  },
-  {
-    "category": "Soccer",
-    "title": "Barrow vs Kidderminster Harriers",
-    "start_time": "December 5, 2026 12:00 PM",
-    "is_live": false,
-    "stream_page": "https://roxiestreams.su/soccer-streams-24",
-    "group": "Soccer",
-    "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://admin.formaturamaxi.com.br/fana11.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -408,9 +381,10 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/beines.m3u8"
+      "https://admin2.formaturamaxi.com.br/dep.m3u8",
+      "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -420,10 +394,19 @@
     "stream_page": "https://roxiestreams.su/soccer-streams-25",
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/mls.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
+  },
+  {
+    "category": "Soccer",
+    "title": "Barrow vs Kidderminster Harriers",
+    "start_time": "December 5, 2026 12:00 PM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/soccer-streams-24",
+    "group": "Soccer",
+    "epg_id": "Soccer.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -433,10 +416,8 @@
     "stream_page": "https://roxiestreams.su/soccer-streams-26",
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/aztecadeportesmx.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Soccer",
@@ -447,125 +428,205 @@
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
     "streams": [],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "NHL",
-    "title": "San Jose Sharks vs New York Islanders",
-    "start_time": "December 4, 2026 04:00 PM",
+    "title": "Detroit Red Wings vs Boston Bruins",
+    "start_time": "December 5, 2026 10:00 AM",
     "is_live": false,
     "stream_page": "https://roxiestreams.su/nhl-streams-1",
     "group": "Hockey",
     "epg_id": "NHL.Hockey.Dummy.us",
-    "streams": [
-      "https://tedesco.formaturamaxi.com.br/nhl.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "NHL",
-    "title": "Chicago Blackhawks vs St. Louis Blues",
-    "start_time": "December 4, 2026 05:00 PM",
+    "title": "Florida Panthers vs Montreal Canadiens",
+    "start_time": "December 5, 2026 10:00 AM",
     "is_live": false,
     "stream_page": "https://roxiestreams.su/nhl-streams-2",
     "group": "Hockey",
     "epg_id": "NHL.Hockey.Dummy.us",
-    "streams": [
-      "https://tedesco.formaturamaxi.com.br/nhl2.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "NHL",
-    "title": "Buffalo Sabres vs Vancouver Canucks",
-    "start_time": "December 4, 2026 06:00 PM",
+    "title": "Columbus Blue Jackets vs Nashville Predators",
+    "start_time": "December 5, 2026 11:00 AM",
     "is_live": false,
     "stream_page": "https://roxiestreams.su/nhl-streams-3",
     "group": "Hockey",
     "epg_id": "NHL.Hockey.Dummy.us",
-    "streams": [
-      "https://tedesco.formaturamaxi.com.br/nhl3.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "NHL",
-    "title": "Seattle Kraken vs Anaheim Ducks",
-    "start_time": "December 4, 2026 07:00 PM",
+    "title": "New Jersey Devils vs Pittsburgh Penguins",
+    "start_time": "December 5, 2026 12:00 PM",
     "is_live": false,
     "stream_page": "https://roxiestreams.su/nhl-streams-4",
     "group": "Hockey",
     "epg_id": "NHL.Hockey.Dummy.us",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nhl4.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
+  },
+  {
+    "category": "NHL",
+    "title": "Washington Capitals vs Calgary Flames",
+    "start_time": "December 5, 2026 12:30 PM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/nhl-streams-5",
+    "group": "Hockey",
+    "epg_id": "NHL.Hockey.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
+  },
+  {
+    "category": "NHL",
+    "title": "Tampa Bay Lightning vs Ottawa Senators",
+    "start_time": "December 5, 2026 04:00 PM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/nhl-streams-6",
+    "group": "Hockey",
+    "epg_id": "NHL.Hockey.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
+  },
+  {
+    "category": "NHL",
+    "title": "Colorado Avalanche vs New York Rangers",
+    "start_time": "December 5, 2026 04:00 PM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/nhl-streams-7",
+    "group": "Hockey",
+    "epg_id": "NHL.Hockey.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
+  },
+  {
+    "category": "NHL",
+    "title": "Toronto Maple Leafs vs Carolina Hurricanes",
+    "start_time": "December 5, 2026 04:00 PM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/nhl-streams-8",
+    "group": "Hockey",
+    "epg_id": "NHL.Hockey.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
+  },
+  {
+    "category": "NHL",
+    "title": "Winnipeg Jets vs Vegas Golden Knights",
+    "start_time": "December 5, 2026 04:00 PM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/nhl-streams-9",
+    "group": "Hockey",
+    "epg_id": "NHL.Hockey.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
+  },
+  {
+    "category": "NHL",
+    "title": "Philadelphia Flyers vs Minnesota Wild",
+    "start_time": "December 5, 2026 05:00 PM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/nhl-streams-10",
+    "group": "Hockey",
+    "epg_id": "NHL.Hockey.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
+  },
+  {
+    "category": "NHL",
+    "title": "Utah Mammoth vs Los Angeles Kings",
+    "start_time": "December 5, 2026 07:00 PM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/nhl-streams-11",
+    "group": "Hockey",
+    "epg_id": "NHL.Hockey.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
+  },
+  {
+    "category": "NHL",
+    "title": "Dallas Stars vs Vancouver Canucks",
+    "start_time": "December 5, 2026 07:00 PM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/nhl-streams-12",
+    "group": "Hockey",
+    "epg_id": "NHL.Hockey.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Fighting",
-    "title": "WWE Smackdown",
-    "start_time": "December 4, 2026 5:00 PM",
+    "title": "UFC Fight Night: Adesanya vs. Kopylov",
+    "start_time": "December 5, 2026 7:00 AM",
     "is_live": false,
-    "stream_page": "https://roxiestreams.su/wwe-streams",
+    "stream_page": "https://roxiestreams.su/ufc",
     "group": "Combat Sports",
-    "epg_id": "PPV.EVENTS.Dummy.us",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/wwe.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "epg_id": "UFC.Fight.Pass.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
-    "category": "Motorsports",
-    "title": "Formula 1 - Free Practice",
-    "start_time": "December 4, 2026 1:30 AM",
+    "category": "Fighting",
+    "title": "Walker vs. Rocha: Wolf at the Door",
+    "start_time": "December 5, 2026 11:00 AM",
     "is_live": false,
-    "stream_page": "https://roxiestreams.su/f1",
-    "group": "Motorsports",
-    "epg_id": "Racing.Dummy.us",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/f1.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "stream_page": "https://roxiestreams.su/ppv-streams-1",
+    "group": "Combat Sports",
+    "epg_id": "Combat.Sports.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
-    "category": "Motorsports",
-    "title": "Formula 1 - Free Practice 2",
-    "start_time": "December 4, 2026 5:00 AM",
+    "category": "Fighting",
+    "title": "Benavidez vs. Cieslak",
+    "start_time": "December 5, 2026 1:00 PM",
     "is_live": false,
-    "stream_page": "https://roxiestreams.su/f1",
-    "group": "Motorsports",
-    "epg_id": "Racing.Dummy.us",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/f1.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "stream_page": "https://roxiestreams.su/ppv-streams-2",
+    "group": "Combat Sports",
+    "epg_id": "Combat.Sports.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
-    "category": "Motorsports",
-    "title": "Snowball Derby",
-    "start_time": "December 4, 2026 8:00 AM",
+    "category": "Fighting",
+    "title": "The Show Before the Show",
+    "start_time": "December 10, 2026 11:00 AM",
     "is_live": false,
-    "stream_page": "https://roxiestreams.su/floracing-1",
-    "group": "Motorsports",
-    "epg_id": "Racing.Dummy.us",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/flo.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "stream_page": "https://roxiestreams.su/ppv-streams-1",
+    "group": "Combat Sports",
+    "epg_id": "Combat.Sports.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
-    "category": "Motorsports",
-    "title": "Eibach Gateway Dirt Nationals - Race",
-    "start_time": "December 4, 2026 1:00 PM",
+    "category": "Fighting",
+    "title": "PFL MENA 12: Al Khobar",
+    "start_time": "December 12, 2026 7:00 AM",
     "is_live": false,
-    "stream_page": "https://roxiestreams.su/floracing-2",
-    "group": "Motorsports",
-    "epg_id": "Racing.Dummy.us",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/flo.m3u8",
-      "https://admin2.formaturamaxi.com.br/flo2.m3u8"
-    ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "stream_page": "https://roxiestreams.su/ppv-streams-1",
+    "group": "Combat Sports",
+    "epg_id": "Combat.Sports.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
+  },
+  {
+    "category": "Fighting",
+    "title": "Project Series: Diaz vs. Chaves",
+    "start_time": "December 12, 2026 5:00 PM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/ppv-streams-2",
+    "group": "Combat Sports",
+    "epg_id": "Combat.Sports.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Motorsports",
@@ -576,9 +637,10 @@
     "group": "Motorsports",
     "epg_id": "Racing.Dummy.us",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/f1.m3u8"
+      "https://admin2.formaturamaxi.com.br/f1.m3u8",
+      "https://admin2.formaturamaxi.com.br/main.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Motorsports",
@@ -589,9 +651,10 @@
     "group": "Motorsports",
     "epg_id": "Racing.Dummy.us",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/f1.m3u8"
+      "https://admin2.formaturamaxi.com.br/f1.m3u8",
+      "https://admin2.formaturamaxi.com.br/main.m3u8"
     ],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
   },
   {
     "category": "Motorsports",
@@ -602,6 +665,17 @@
     "group": "Motorsports",
     "epg_id": "Racing.Dummy.us",
     "streams": [],
-    "scraped_at": "2026-12-05T07:08:41Z"
+    "scraped_at": "2026-12-05T17:04:03Z"
+  },
+  {
+    "category": "Motorsports",
+    "title": "Eibach Gateway Dirt Nationals - Race",
+    "start_time": "December 5, 2026 1:00 PM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/floracing-1",
+    "group": "Motorsports",
+    "epg_id": "Racing.Dummy.us",
+    "streams": [],
+    "scraped_at": "2026-12-05T17:04:03Z"
   }
 ]

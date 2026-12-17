@@ -7,10 +7,8 @@
     "stream_page": "https://roxiestreams.su/soccer-streams-1",
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://tedesco.formaturamaxi.com.br/fs2.m3u8"
-    ],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "streams": [],
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "Soccer",
@@ -20,11 +18,8 @@
     "stream_page": "https://roxiestreams.su/soccer-streams-2",
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://tedesco.formaturamaxi.com.br/bein.m3u8",
-      "https://tedesco.formaturamaxi.com.br/beines.m3u8"
-    ],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "streams": [],
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "Soccer",
@@ -37,7 +32,7 @@
     "streams": [
       "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
     ],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "Soccer",
@@ -47,10 +42,8 @@
     "stream_page": "https://roxiestreams.su/soccer-streams-4",
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://tedesco.formaturamaxi.com.br/golazo.m3u8"
-    ],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "streams": [],
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "Soccer",
@@ -60,10 +53,8 @@
     "stream_page": "https://roxiestreams.su/soccer-streams-5",
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://tedesco.formaturamaxi.com.br/prem1.m3u8"
-    ],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "streams": [],
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "Soccer",
@@ -76,7 +67,7 @@
     "streams": [
       "https://admin2.formaturamaxi.com.br/main.m3u8"
     ],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "Soccer",
@@ -89,7 +80,7 @@
     "streams": [
       "https://admin2.formaturamaxi.com.br/prem2.m3u8"
     ],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "Soccer",
@@ -99,11 +90,8 @@
     "stream_page": "https://roxiestreams.su/soccer-streams-2",
     "group": "Soccer",
     "epg_id": "Soccer.Dummy.us",
-    "streams": [
-      "https://tedesco.formaturamaxi.com.br/bein.m3u8",
-      "https://tedesco.formaturamaxi.com.br/beines.m3u8"
-    ],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "streams": [],
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "NHL",
@@ -114,9 +102,9 @@
     "group": "Hockey",
     "epg_id": "NHL.Hockey.Dummy.us",
     "streams": [
-      "https://tedesco.formaturamaxi.com.br/nhl.m3u8"
+      "https://admin2.formaturamaxi.com.br/nhl.m3u8"
     ],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "NHL",
@@ -126,8 +114,10 @@
     "stream_page": "https://roxiestreams.su/nhl-streams-2",
     "group": "Hockey",
     "epg_id": "NHL.Hockey.Dummy.us",
-    "streams": [],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nhl2.m3u8"
+    ],
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "NHL",
@@ -137,19 +127,23 @@
     "stream_page": "https://roxiestreams.su/nhl-streams-3",
     "group": "Hockey",
     "epg_id": "NHL.Hockey.Dummy.us",
-    "streams": [],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "streams": [
+      "https://admin.formaturamaxi.com.br/nhl3.m3u8"
+    ],
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "NHL",
     "title": "San Jose Sharks vs Vegas Golden Knights",
     "start_time": "December 16, 2026 07:00 PM",
     "is_live": false,
-    "stream_page": "https://roxiestreams.su/nhl-streams-4",
+    "stream_page": "https://roxiestreams.su/nhl-streams-1",
     "group": "Hockey",
     "epg_id": "NHL.Hockey.Dummy.us",
-    "streams": [],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nhl.m3u8"
+    ],
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "Fighting",
@@ -159,8 +153,36 @@
     "stream_page": "https://roxiestreams.su/aew",
     "group": "Combat Sports",
     "epg_id": "Combat.Sports.Dummy.us",
-    "streams": [],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/aew.m3u8"
+    ],
+    "scraped_at": "2026-12-17T05:27:09Z"
+  },
+  {
+    "category": "Fighting",
+    "title": "WWE Worlds Collide: Doomsday",
+    "start_time": "December 16, 2026 5:00 PM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/wwe-streams",
+    "group": "Combat Sports",
+    "epg_id": "PPV.EVENTS.Dummy.us",
+    "streams": [
+      "https://admin.formaturamaxi.com.br/wwe.m3u8"
+    ],
+    "scraped_at": "2026-12-17T05:27:09Z"
+  },
+  {
+    "category": "Fighting",
+    "title": "AEW: Worlds End",
+    "start_time": "December 19, 2026 5:00 PM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/aew",
+    "group": "Combat Sports",
+    "epg_id": "Combat.Sports.Dummy.us",
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/aew.m3u8"
+    ],
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "Motorsports",
@@ -171,7 +193,7 @@
     "group": "Motorsports",
     "epg_id": "Racing.Dummy.us",
     "streams": [],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "scraped_at": "2026-12-17T05:27:09Z"
   },
   {
     "category": "Motorsports",
@@ -182,6 +204,6 @@
     "group": "Motorsports",
     "epg_id": "Racing.Dummy.us",
     "streams": [],
-    "scraped_at": "2026-12-16T23:00:31Z"
+    "scraped_at": "2026-12-17T05:27:09Z"
   }
 ]
